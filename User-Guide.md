@@ -6,13 +6,13 @@
 <hr>
 <h2 data-heading="Adding an account">Adding an account</h2>
 <p>From the main menu select <code>Add account</code>. VinMail will guide you through:</p>
-<ul>
-<li><strong>Alias</strong>&nbsp;&nbsp;&nbsp;&nbsp;-> a short name for the account, e.g. <code>work</code> or <code>personal</code></li>
-<li><strong>Email address</strong>&nbsp;-> your full email address</li>
-<li><strong>Display name</strong>&nbsp;&nbsp;-> the name recipients will see in the From field</li>
-<li><strong>SMTP preset</strong>&nbsp;&nbsp;-> pick your provider from the list or enter custom SMTP details</li>
-<li><strong>Password</strong>&nbsp;&nbsp;&nbsp;-> your app password, stored as plain text or GPG encrypted</li>
-</ul>
+<table>
+<tr><td><strong>Alias</strong></td><td>→ a short name for the account, e.g. <code>work</code> or <code>personal</code></td></tr>
+<tr><td><strong>Email address</strong></td><td>→ your full email address</td></tr>
+<tr><td><strong>Display name</strong></td><td>→ the name recipients will see in the From field</td></tr>
+<tr><td><strong>SMTP preset</strong></td><td>→ pick your provider or enter custom SMTP details</td></tr>
+<tr><td><strong>Password</strong></td><td>→ your app password, stored as plain text or GPG encrypted</td></tr>
+</table>
 <p>Leave any prompt empty and press <code>Enter</code> to abort the wizard at any point.</p>
 <hr>
 <h2 data-heading="Gmail / Google Workspace setup">Gmail / Google Workspace setup</h2>
