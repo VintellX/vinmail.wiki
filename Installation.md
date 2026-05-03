@@ -1,5 +1,5 @@
-<p>VinMail can be installed on Arch-based systems via AUR on Arch or manually on any system with Bash and msmtp.</p>
-<hr>
+> VinMail can be installed on Arch-based systems via AUR on Arch or manually on any system with Bash and msmtp.
+
 <h2 data-heading="Arch Linux (AUR)">Arch Linux (AUR)</h2>
 <p>Using an AUR helper:</p>
 <pre><code class="language-bash">yay -S vinmail
