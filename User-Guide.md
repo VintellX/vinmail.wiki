@@ -7,11 +7,11 @@
 <h2 data-heading="Adding an account">Adding an account</h2>
 <p>From the main menu select <code>Add account</code>. VinMail will guide you through:</p>
 <ul>
-<li><strong>Alias</strong>         -> a short name for the account, e.g. <code>work</code> or <code>personal</code></li>
-<li><strong>Email address</strong> -> your full email address</li>
-<li><strong>Display name</strong>  -> the name recipients will see in the From field</li>
-<li><strong>SMTP preset</strong>   -> pick your provider from the list or enter custom SMTP details</li>
-<li><strong>Password</strong>      -> your app password, stored as plain text or GPG encrypted</li>
+<li><strong>Alias</strong>\t-> a short name for the account, e.g. <code>work</code> or <code>personal</code></li>
+<li><strong>Email address</strong>\t-> your full email address</li>
+<li><strong>Display name</strong>\t-> the name recipients will see in the From field</li>
+<li><strong>SMTP preset</strong>\t-> pick your provider from the list or enter custom SMTP details</li>
+<li><strong>Password</strong>\t-> your app password, stored as plain text or GPG encrypted</li>
 </ul>
 <p>Leave any prompt empty and press <code>Enter</code> to abort the wizard at any point.</p>
 <hr>
