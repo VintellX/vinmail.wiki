@@ -51,7 +51,7 @@ msmtp | SMTP transport for sending mail
 <p>On Arch:</p>
 <pre><code class="language-bash">sudo pacman -R vinmail
 </code></pre>
-<p>On Homebrew:</p>
+<p>Via Homebrew:</p>
 <pre><code class="language-bash">brew uninstall vinmail
 brew untap VintellX/vinmail
 </code></pre>
