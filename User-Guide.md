@@ -47,21 +47,21 @@
 <tr><td><code>b</code></td><td>Edit Bcc (editable any time, not written to headers)</td></tr>
 <tr><td><code>s</code></td><td>Edit Subject (editable any time)</td></tr>
 <tr><td><code>e</code></td><td>Open body in <code>$EDITOR</code></td></tr>
-<tr><td><code>a</code></td><td>Manage attachments — add by path (Tab completion supported), remove by index</td></tr>
+<tr><td><code>a</code></td><td>Manage attachments, add by path (Tab completion supported), remove by index</td></tr>
 <tr><td><code>g</code></td><td>Toggle GPG signing</td></tr>
 <tr><td><code>d</code></td><td>Save as draft</td></tr>
 <tr><td><code>y</code></td><td>Preview full body and send</td></tr>
-<tr><td><code>q</code></td><td>Discard or exit — if draft was saved, exits without prompting</td></tr>
+<tr><td><code>q</code></td><td>Discard or exit. If a draft was saved, exits without prompting</td></tr>
 </table>
 <hr>
 
 <h2>Drafts</h2>
-<p>Press <code>d</code> in the compose screen at any point to save your current message as a draft. All fields are saved — To, Cc, Bcc, Subject, body, attachments, and GPG settings.</p>
+<p>Press <code>d</code> in the compose screen at any point to save your current message as a draft. All fields are saved: To, Cc, Bcc, Subject, body, attachments, and GPG settings.</p>
 <p>From the main menu select <code>Drafts</code> (the count in brackets shows how many drafts are saved). Inside the draft list:</p>
 <ul>
-<li>Press <code>Enter</code> to open a draft — it reopens the compose screen pre-filled</li>
-<li>Press <code>d</code> to delete a draft directly from the list without opening it</li>
-<li>Press <code>q</code> to go back to the main menu</li>
+<li>Press <code>Enter</code> to open a draft. It reopens the compose screen pre-filled.</li>
+<li>Press <code>d</code> to delete a draft directly from the list without opening it.</li>
+<li>Press <code>q</code> to go back to the main menu.</li>
 </ul>
 <p>When a draft is sent successfully it is deleted automatically.</p>
 <hr>
@@ -70,9 +70,9 @@
 <p>Select <code>Reply to mail</code> from the main menu. VinMail will ask for the path to the original message as a <code>.eml</code> file. Tab completion is supported for the path.</p>
 <p>Most mail clients can export a message as <code>.eml</code>:</p>
 <ul>
-<li><strong>Thunderbird</strong> — right-click message → Save As</li>
-<li><strong>Gmail</strong> — open message → More (⋮) → Download message</li>
-<li><strong>Apple Mail</strong> — File → Save As</li>
+<li><strong>Thunderbird</strong>: right-click message → Save As</li>
+<li><strong>Gmail</strong>: open message → More (⋮) → Download message</li>
+<li><strong>Apple Mail</strong>: File → Save As</li>
 </ul>
 <p>VinMail parses the original message and shows what it found:</p>
 <pre><code>  From    : sender@example.com
