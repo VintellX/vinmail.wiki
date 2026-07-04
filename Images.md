@@ -1,1 +1,1 @@
-<img width="940" height="650" alt="Screenshot_2026-07-01_20-43-11 png" src="https://github.com/user-attachments/assets/50d823c8-8580-4850-803f-6808539197d6" />
+<img width="1036" height="750" alt="vinmail" src="https://github.com/user-attachments/assets/7c68541c-8409-4f0d-87a8-aefda9ff2fd9" />
